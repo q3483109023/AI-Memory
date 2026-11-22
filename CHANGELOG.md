@@ -1,5 +1,12 @@
 # 记忆库更新记录
 
+## 2026-11-22 · 补充深度学习服务器环境档案
+
+- 新建 `environment/deep-learning.md`，整理 Ubuntu、CPU/RAM、**2 × Tesla PG500-216**、驱动、CUDA、Miniforge、项目专用 Python/PyTorch 版本、DePlot/nanoVLM/AIGTD 路径及环境管理约束。
+- 明确主机名 `v100-desktop` **不代表 GPU 型号 V100**；`nvidia-smi` 的 CUDA 版本与 PyTorch 构建版本不同；不同时间和项目的 Python/Conda 记录不得混写。
+- 增加安全只读环境核验命令，并更新 `README.md`、`START_HERE.md`、`profile/technical.md`、`AGENTS.md` 的读取入口；不声称本次实际登录服务器。
+
+
 ## 2026-11-22 · 历史上下文系统性扩充与目录重构
 
 - 基于当前可检索的历史对话、已有项目材料和 GitHub 状态，扩展长期个人画像、经历、认知/学习观察、工作方法和职业取向；区分自述、实际证据与未验证推测。

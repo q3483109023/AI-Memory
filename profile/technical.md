@@ -10,7 +10,9 @@
 - **工程与实验**：会查看数据集实际组织、运行日志、PyTorch 模型推理、指标与真实文件；想提高测试、复现、实验治理、AI 应用工程与可展示产物能力。
 
 ## 历史研究计算环境（必须以实时运行结果为准）
-- 服务器：Linux Ubuntu 22.04.5；历史主机名 v100-desktop，工作区 `/home/zhuangyr/dl-workspace`；用户以 VS Code Remote-SSH 和 Bash 访问，GPU 曾报告为两张。无需将账号名/地址作为跨 AI 登录凭据。
+
+**详细权威环境档案：[`environment/deep-learning.md`](../environment/deep-learning.md)**（硬件、GPU 型号、CUDA、Miniforge、各项目 Python/PyTorch 版本、只读环境检查命令）。此处仅为索引摘要。
+- 服务器：Linux Ubuntu 22.04.5；历史主机名 v100-desktop，工作区 `/home/zhuangyr/dl-workspace`；用户以 VS Code Remote-SSH 和 Bash 访问，历史实测 GPU 为 **2 × Tesla PG500-216（每张 32768 MiB）**，**主机名不代表 GPU 是 V100**。无需将账号名/地址作为跨 AI 登录凭据。
 - Miniforge 目录曾为 `/home/zhuangyr/tools/miniforge3`；历史示例环境包含 Python 3.11.18、PyTorch 2.5.1+cu121、驱动 580.178.04 和系统报告 CUDA 13.0。**CUDA 驱动显示版本≠PyTorch 构建版本**。
 - DePlot 本地权重与脚本、AIGTD 五折模型等仅在各自工作环境中存在，GitHub 文件/连接器不保证能访问远程权重和数据。
 - 偏好每项目独立 Conda 环境、不自动激活、不动系统 Python、不用 sudo pip/全局安装；不同项目已有环境路径可能不同，应先检查并复用，不自作主张迁移。

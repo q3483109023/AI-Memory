@@ -8,6 +8,7 @@
 | 一分钟接手 | [START_HERE.md](START_HERE.md) |
 | 认识个人背景、能力、学习特点 | [profile/overview.md](profile/overview.md) → 按需读取 [profile/](profile/) |
 | 知道如何与我高效合作 | [workflows/INDEX.md](workflows/INDEX.md) → 对应任务的协议 |
+| 深度学习服务器、GPU、Conda 与模型环境 | [environment/deep-learning.md](environment/deep-learning.md) |
 | 当前科研/课程项目进度 | [STATUS.md](STATUS.md) → [projects/](projects/) |
 | 重要目标变化与已实践案例 | [history/decisions.md](history/decisions.md)、[history/workflow-evidence.md](history/workflow-evidence.md) |
 | 任务结束后的记忆更新 | [UPDATE_PROMPT.md](UPDATE_PROMPT.md)；[CHANGELOG.md](CHANGELOG.md) |
@@ -28,6 +29,8 @@ AI-Memory/
 │   ├── academic-presentation.md, engineering-github.md
 │   ├── dataset-experiments.md, coursework-delivery.md
 │   └── english-reading.md
+├── environment/
+│   └── deep-learning.md
 ├── history/
 │   ├── decisions.md, workflow-evidence.md
 └── projects/
@@ -37,6 +40,7 @@ AI-Memory/
 ## 数据分类与证据标准
 - **profile/**：稳定事实、长期取向、学习观察；区分用户直接陈述与跨会话归纳，不做心理诊断。
 - **workflows/**：场景化默认执行规则；不是所有任务都要套全部步骤，也不是用户永不改变的硬性要求。
+- **environment/**：服务器硬件、GPU/CUDA、Python/Conda、项目环境和只读检查命令的带日期历史实测，不当作实时配置。
 - **projects/** + **STATUS.md**：当前项目及时间性状态，按真实代码、数据/日志、报告与交付证据更新。
 - **history/**：重要决策理由和已验证/未验证协作案例，不保存每次聊天的流水账。
 - **CHANGELOG + Git 历史**：重要更新摘要和可恢复版本；不把已经过时的状态不断堆进首页。
