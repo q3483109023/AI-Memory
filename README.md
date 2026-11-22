@@ -1,50 +1,51 @@
-# AI-Memory · 私有跨 AI 上下文库
+# AI-Memory｜私有跨 AI 个人与项目上下文库
 
-> 用途：保存**个人画像**、**活跃项目状态**及**协作规则**，让不同 AI 在换平台、换会话或长期中断之后快速接手。  
-> 基线：**2026-11-22**。使用前须根据现实变化更新，不能把历史快照当作实时事实。
+> **Private · 2026-11-22 体系重构**。用途：跨 ChatGPT、Claude、Gemini、编程代理等迁移我的稳定背景、思考/学习特点、协作规则和项目进度。它不是公开简历、聊天记录备份或自动后台同步服务。
 
-## 先读什么
+## 从哪里开始（按任务选择，不需通读全部）
+| 需求 | 读取入口 |
+| --- | --- |
+| 一分钟接手 | [START_HERE.md](START_HERE.md) |
+| 认识个人背景、能力、学习特点 | [profile/overview.md](profile/overview.md) → 按需读取 [profile/](profile/) |
+| 知道如何与我高效合作 | [workflows/INDEX.md](workflows/INDEX.md) → 对应任务的协议 |
+| 当前科研/课程项目进度 | [STATUS.md](STATUS.md) → [projects/](projects/) |
+| 重要目标变化与已实践案例 | [history/decisions.md](history/decisions.md)、[history/workflow-evidence.md](history/workflow-evidence.md) |
+| 任务结束后的记忆更新 | [UPDATE_PROMPT.md](UPDATE_PROMPT.md)；[CHANGELOG.md](CHANGELOG.md) |
 
-| 目的 | 必读文件 | 按需补充 |
-|---|---|---|
-| 1 分钟了解我和项目 | [`START_HERE.md`](START_HERE.md) | — |
-| 写作、答疑、学习规划 | [`profile/overview.md`](profile/overview.md)、[`profile/preferences.md`](profile/preferences.md) | [`profile/education-career.md`](profile/education-career.md) |
-| 编程、部署、工程开发 | `profile/overview.md`、[`profile/technical.md`](profile/technical.md) | `profile/preferences.md` |
-| 科研或课程项目接手 | [`STATUS.md`](STATUS.md)、对应 [`projects/`](projects/) 文件 | `profile/preferences.md` |
-| 完成任务后回写状态 | [`UPDATE_PROMPT.md`](UPDATE_PROMPT.md) | `CHANGELOG.md` |
-
-### 目录
-
+## 仓库结构（一个事实尽量只维护一个权威位置）
 ```text
 AI-Memory/
-├── README.md                  # 使用说明
-├── START_HERE.md              # 所有 AI 的短上下文入口
-├── STATUS.md                  # 活跃项目状态索引
-├── AGENTS.md                  # AI 代理协作规范
-├── UPDATE_PROMPT.md           # 任务结束后增量更新规则与提示词
-├── REVIEW_CHECKLIST.md       # 初始化质量审查、待核实项
-├── CHANGELOG.md               # 重要记忆更新记录
+├── README.md, START_HERE.md, STATUS.md
+├── AGENTS.md, UPDATE_PROMPT.md
+├── CHANGELOG.md, REVIEW_CHECKLIST.md
 ├── profile/
-│   ├── overview.md            # 稳定身份、长期目标、研究核心
-│   ├── education-career.md    # 经历、阶段目标、职业规划
-│   ├── technical.md           # 自评技能和历史开发环境
-│   └── preferences.md         # 阅读、科研、写作、AI 协作偏好
+│   ├── overview.md, education-career.md, technical.md
+│   ├── cognition-learning.md, work-style.md
+│   ├── preferences.md, timeline.md
+├── workflows/
+│   ├── INDEX.md, ai-collaboration.md
+│   ├── learning-explanation.md, paper-research.md
+│   ├── academic-presentation.md, engineering-github.md
+│   ├── dataset-experiments.md, coursework-delivery.md
+│   └── english-reading.md
+├── history/
+│   ├── decisions.md, workflow-evidence.md
 └── projects/
-    ├── chartqa.md
-    ├── aigtd.md
-    ├── vit-oxford102.md
-    └── coursework.md
+    ├── chartqa.md, aigtd.md, vit-oxford102.md, coursework.md
 ```
 
-## 数据来源与可信度
+## 数据分类与证据标准
+- **profile/**：稳定事实、长期取向、学习观察；区分用户直接陈述与跨会话归纳，不做心理诊断。
+- **workflows/**：场景化默认执行规则；不是所有任务都要套全部步骤，也不是用户永不改变的硬性要求。
+- **projects/** + **STATUS.md**：当前项目及时间性状态，按真实代码、数据/日志、报告与交付证据更新。
+- **history/**：重要决策理由和已验证/未验证协作案例，不保存每次聊天的流水账。
+- **CHANGELOG + Git 历史**：重要更新摘要和可恢复版本；不把已经过时的状态不断堆进首页。
 
-- **用户明确确认**：来自用户直接陈述、较稳定的信息，带有时间背景。
-- **资料/操作证据**：项目文件、程序运行记录、GitHub 分支/PR；用来区分“计划、代码存在、执行通过、课程交付”。
-- **待核实**：只留在对应文件的待确认区，不默认为已完成。
-- 不得用 AI 的旧建议、推测、过时计划替换用户已更新的决定。
+## 安全、权限、维护
+- 这里有姓名、教育、技能及历史工作环境等私有信息，**不可转公开仓库或原样复制到公共 Issue、论文、简历**。
+- 绝不加入 API Key、Token、SSH 私钥、密码、Cookie、证件/学号号码、他人敏感信息、未经授权的原始数据。
+- 每个 AI 需独立授权才能读取私有仓库；外部 AI 没有权限时只给必要摘要或受控文件，不声称自动同步。
+- **当前用户要求优先于历史偏好**；事实冲突时先查最新一手证据，保留未知和时效性。
+- 重要里程碑后用 [UPDATE_PROMPT.md](UPDATE_PROMPT.md) 提议最小差异、检查隐私、提交 Git；不为无关问答更新。
 
-## 私有仓库安全规则
-
-**仅用于私有仓库。** `profile/` 有个人履历与学习信息，绝不直接把此仓库改成 Public。Git 历史不会因为删除某段文字就自动消失。不得保存 API Key、密码、访问令牌、Cookie、SSH 私钥、学号证件号码、手机号、未授权的原始课程数据、他人私密信息。服务器路径只是历史环境记录，不是可登录凭证。
-
-**这份库不是自动记忆服务**：不同 AI 需要有读取此私有仓库的权限；能否写回、是否自动读取由平台及用户授权决定。未经审查不要直接提交或同步记忆更改。
+最后核验：仓库是否 Private；主分支内容和实际项目状态是否匹配；用户可随时修改/减少任何自我描述。

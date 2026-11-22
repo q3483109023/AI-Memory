@@ -1,29 +1,25 @@
-# 技术能力与工程环境
+# 技术基础与真实工程环境
 
-**快照日期：2026-11-22**。技能熟练度是用户自评与历史操作经验，不能当作客观认证；环境信息需在服务器实际执行时重新验证。
+> 2026-11-22，技能多是用户自评及项目证据，**熟悉、接触、能运行、能独立实现、能复现论文、工程生产经验**是不同能力层级。
 
-## 技术基础（实事求是）
+## 技能画像（保守、具体）
+- **Python、C++**：有独立编程与项目实践；数据结构算法约中等基础。曾深入追问 Python 对象/变量绑定、容器、列表推导式、嵌套表达式与实际执行语义。
+- **PyTorch/深度学习**：能配置环境、运行模型、部分修改代码/阅读训练与推理逻辑；接触 CNN、Transformer、Attention、BERT/RoBERTa、ViT、CLIP、LLM/MLLM 等；仍在深化公式/张量理解与系统复现能力。
+- **Linux / Bash / Git / GitHub**：能使用 VS Code Remote-SSH、Conda、SSH Git 认证、分支/PR 协作、远程运行与推送；对 Git 历史和大文件清理、版本控制风险需要安全流程。
+- **数据库与 Web**：SQL 中等及 MySQL/PostgreSQL 项目实践；Svelte、Babylon.js、Go/网页前后端有历史接触，不等同全面精通。
+- **工程与实验**：会查看数据集实际组织、运行日志、PyTorch 模型推理、指标与真实文件；想提高测试、复现、实验治理、AI 应用工程与可展示产物能力。
 
-| 领域 | 历史能力/经验 | 使用时注意 |
-|---|---|---|
-| 编程 | Python 与 C++ 有独立做项目经验，了解常用数据结构算法 | 遇到新框架仍需提供真实可执行例子 |
-| 工具 | Linux、Bash、Git、GitHub、VS Code Remote-SSH、Conda | 不默认无条件拥有本机/远程执行权限 |
-| 数据与后端 | SQL（包括 MySQL/PostgreSQL 相关实践），Python 数据处理 | 不假定已经精通生产级数据库运维 |
-| AI/深度学习 | PyTorch 能运行与部分修改代码；学习过 CNN、ViT、Transformer、BERT、GPT、CLIP、MLLM 等 | 理解机制不等于完整复现过论文或大规模模型训练 |
-| Web/工程 | 有 Svelte、Babylon.js、Go 等历史项目接触 | 技能是否熟练需根据具体项目验证 |
-| 实验分析 | 能检查数据集、训练日志、评价指标和模型样例；正积累评估/错误分析规范 | 不得把小样例跑通等同完整实验通过 |
+## 历史研究计算环境（必须以实时运行结果为准）
+- 服务器：Linux Ubuntu 22.04.5；历史主机名 v100-desktop，工作区 `/home/zhuangyr/dl-workspace`；用户以 VS Code Remote-SSH 和 Bash 访问，GPU 曾报告为两张。无需将账号名/地址作为跨 AI 登录凭据。
+- Miniforge 目录曾为 `/home/zhuangyr/tools/miniforge3`；历史示例环境包含 Python 3.11.18、PyTorch 2.5.1+cu121、驱动 580.178.04 和系统报告 CUDA 13.0。**CUDA 驱动显示版本≠PyTorch 构建版本**。
+- DePlot 本地权重与脚本、AIGTD 五折模型等仅在各自工作环境中存在，GitHub 文件/连接器不保证能访问远程权重和数据。
+- 偏好每项目独立 Conda 环境、不自动激活、不动系统 Python、不用 sudo pip/全局安装；不同项目已有环境路径可能不同，应先检查并复用，不自作主张迁移。
 
-## 历史深度学习服务器环境（仅供查找与复核）
+## 验证和安全原则
+1. 先核查 git status/分支/依赖/GPU/脚本/数据/权重，避免覆盖非空目录或猜测工作环境。
+2. 先单样本/小批量 dry-run，再批量运行，再根据真实日志修复；训练昂贵时先判断可行性与最小实验。
+3. 模型评估明确数据集/划分/协议/阈值/随机种子与正类定义，保留日志和配置，拒绝跨协议夸大比较。
+4. 使用 GitHub PR/CI 与服务器日志双层验收；单元测试、合成测试、回放一致性、真实 GPU 推理各证明不同事情。
+5. 不意外追踪原始数据、密钥、模型大权重或敏感逐样本输出；不做不必要的强制 push、clean、重写历史。
 
-- 主要流程：本地 VS Code Remote-SSH 连接 Linux 服务器、Bash 命令、独立 Conda 环境；偏好不修改系统配置、不在全局环境安装包。
-- 历史记录：Ubuntu 22.04.5；服务器有两张 GPU；此前曾使用 NVIDIA 驱动 580.178.04、显示 CUDA 13.0，具体项目 Python 3.11 / PyTorch 2.5.1+cu121。
-- 历史工作区：`/home/zhuangyr/dl-workspace`。ChartQA 项目目录曾约定为 `/home/zhuangyr/dl-workspace/projects/chartqa`；AIGTD 历史工作目录为 `/home/zhuangyr/dl-workspace/projects/AIGTD_project_starter/AIGTD`。
-- ChatGPT 与 GitHub 连接可编辑授权仓库，**不代表直接操作远程服务器**。通常由 AI 改动仓库，你拉取并在服务器运行，把日志反馈给 AI。
-
-## 工程协作规则
-
-1. 先检查仓库当前分支、Git status、相关权重/数据是否存在、环境版本和 CUDA 可用性；不要从旧对话想当然。
-2. 能用最小实验验证就先做最小实验，避免直接开始代价较高的训练或大量下载。
-3. 优先可追溯分支、PR、单元测试、运行命令和输出目录；需要用户决定时明确呈现差异。
-4. 避免未经授权提交原始数据、逐样本敏感输出、模型权重、密钥；不得擅自覆盖文件、清理仓库或大范围重构。
-5. 区分“GitHub CI 通过”与“用户本地 GPU 运行通过”；两者并不等价。
+相关工作法：`../workflows/engineering-github.md`、`../workflows/dataset-experiments.md`。
