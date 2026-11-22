@@ -6,7 +6,10 @@
 | 需求 | 读取入口 |
 | --- | --- |
 | 一分钟接手 | [START_HERE.md](START_HERE.md) |
-| 认识个人背景、能力、学习特点 | [profile/overview.md](profile/overview.md) → 按需读取 [profile/](profile/) |
+| 个人背景、能力 | [profile/overview.md](profile/overview.md)、[profile/technical.md](profile/technical.md) |
+| **认知与学习特点** | [profile/cognition-learning.md](profile/cognition-learning.md) |
+| **稳定偏好与明确禁忌** | [profile/preferences.md](profile/preferences.md) |
+| **工作方法、已实践经验与形成过程** | [profile/work-style.md](profile/work-style.md) |
 | **人机协作总规则（执行 AI 必读）** | [workflows/ai-collaboration.md](workflows/ai-collaboration.md) → [workflows/INDEX.md](workflows/INDEX.md) 中的任务专用协议 |
 | 深度学习服务器、GPU、Conda 与模型环境 | [environment/deep-learning.md](environment/deep-learning.md) |
 | 当前科研/课程项目进度 | [STATUS.md](STATUS.md) → [projects/](projects/) |

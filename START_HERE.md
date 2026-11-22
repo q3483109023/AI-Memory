@@ -24,6 +24,8 @@
 
 ## 怎样加载更深入的信息
 - 个人事实：`profile/overview.md`、`profile/education-career.md`、`profile/technical.md`；部署/训练任务再读 [environment/deep-learning.md](environment/deep-learning.md)。
-- 学习特点：`profile/cognition-learning.md`；工作方法：`profile/work-style.md`。
+- **如何帮助我真正理解**：[profile/cognition-learning.md](profile/cognition-learning.md)（研究叙事、概念关系、公式/维度、代码和英语阅读；不是固定能力标签）。
+- **稳定偏好与禁忌**：[profile/preferences.md](profile/preferences.md)（期望、表达方式、场景边界和明确反对的做法）。
+- **工作方法与已实践经验**：[profile/work-style.md](profile/work-style.md)（从任务目标反推流程、GitHub+服务器协作、实验验收和历史方法演变）。
 - 对应协作协议：[workflows/INDEX.md](workflows/INDEX.md)；重要决策演变：[history/decisions.md](history/decisions.md)。
 - 每次重要任务完成按 [UPDATE_PROMPT.md](UPDATE_PROMPT.md) 更新；**不自动把本库复制到公开上下文**。
