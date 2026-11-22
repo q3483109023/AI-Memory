@@ -1,0 +1,20 @@
+# Access credentials and private machine-generated files are never allowed
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+id_rsa*
+id_ed25519*
+*secret*
+*token*
+private-data/
+credentials/
+secrets/
+*.sqlite
+*.db
+__pycache__/
+.DS_Store
+Thumbs.db
