@@ -3,7 +3,7 @@
 > 这是包含个人资料的**私有仓库**。不是业务源代码，也不是公共知识库；不同工具需要分别获取授权。
 
 ## 接手时按需读取
-1. 先读 `START_HERE.md`。科研/课程项目再读 `STATUS.md` 和对应 `projects/*.md`。
+1. 先读 `START_HERE.md`。**复杂协作任务先读 `workflows/ai-collaboration.md` 作为唯一通用执行协议**，按实际任务切换执行、学习、研究决策、审查或快速回答模式；科研/课程项目再读 `STATUS.md` 和对应 `projects/*.md`。
 2. 涉及 GPU、CUDA、Conda、PyTorch、远程训练或部署时先读 `environment/deep-learning.md`，区分历史实测与当前环境，不跨项目混写依赖版本。
 3. 判断任务场景：需要个人资料时读 `profile/`；需要具体工作方法时从 `workflows/INDEX.md` 只加载相关协议；需要理解曾为何改方向时读 `history/decisions.md`。
 4. 时间性强的内容必须查本次对话/最新仓库/本地真实日志；GitHub 有代码不等于本地有权重或 GPU 执行成功。
@@ -18,6 +18,7 @@
 
 ## 更新与隐私
 - 每次重要任务结束执行 `UPDATE_PROMPT.md`：更新权威文件中**当前状态**，添加重要决策/里程碑，`CHANGELOG.md` 追加一行摘要，Git 留历史。
+- **协作规则的权威位置为 `workflows/ai-collaboration.md`；`profile/preferences.md` 只是摘要，`profile/work-style.md` 记录历史依据；需要更细节时从 `workflows/INDEX.md` 加载对应场景。**
 - 采用最小修改与可读差异；不追加所有对话、不创建重复事实的多个权威副本。任务在允许范围内可按用户当次授权提交。
 - 不将私有内容贴到公开 PR/Issue/网页；不提交密码、令牌、私钥、cookie、证件、敏感原始数据或未经许可的他人资料。
 - 不擅自声称后台自动更新、跨 AI 自动记忆已完成；如平台没有连接器则用受控文件/摘要方式交接。

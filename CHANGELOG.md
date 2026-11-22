@@ -1,5 +1,13 @@
 # 记忆库更新记录
 
+## 2026-11-22 · 统一人机协作偏好与执行规则
+
+- 将 `workflows/ai-collaboration.md` 明确为跨 AI 的唯一通用执行协议：目标/验收驱动、AI 主动发现工具组合、实际交付与验证、人类决策/权限边界。
+- 清楚区分 **执行任务交付优先** 与 **学习任务理解优先**；新增研究决策、审查、快速问答模式及适用情境、禁忌、完成证据层级。
+- `profile/preferences.md` 收敛为稳定偏好摘要，`profile/work-style.md` 聚焦形成偏好的历史实践；`workflows/INDEX.md` 只负责按任务路由，减少重复与规则冲突。
+- 同步更新 `START_HERE.md`、`AGENTS.md`、`README.md` 的入口与权威关系；保留既有项目状态、环境档案和私有权限。
+
+
 ## 2026-11-22 · 补充深度学习服务器环境档案
 
 - 新建 `environment/deep-learning.md`，整理 Ubuntu、CPU/RAM、**2 × Tesla PG500-216**、驱动、CUDA、Miniforge、项目专用 Python/PyTorch 版本、DePlot/nanoVLM/AIGTD 路径及环境管理约束。
