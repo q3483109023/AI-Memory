@@ -14,6 +14,7 @@
 | 深度学习服务器、GPU、Conda 与模型环境 | [environment/deep-learning.md](environment/deep-learning.md) |
 | 当前科研/课程项目进度 | [STATUS.md](STATUS.md) → [projects/](projects/) |
 | 重要目标变化与已实践案例 | [history/decisions.md](history/decisions.md)、[history/workflow-evidence.md](history/workflow-evidence.md) |
+| 可复用任务技能（实验报告撰写与润色等） | [skills/INDEX.md](skills/INDEX.md) |
 | 任务结束后的记忆更新 | [UPDATE_PROMPT.md](UPDATE_PROMPT.md)；[CHANGELOG.md](CHANGELOG.md) |
 
 ## 仓库结构（一个事实尽量只维护一个权威位置）
@@ -32,6 +33,9 @@ AI-Memory/
 │   ├── academic-presentation.md, engineering-github.md
 │   ├── dataset-experiments.md, coursework-delivery.md
 │   └── english-reading.md
+├── skills/
+│   ├── INDEX.md
+│   └── zh-report-humanizer/
 ├── environment/
 │   └── deep-learning.md
 ├── history/
@@ -43,6 +47,7 @@ AI-Memory/
 ## 数据分类与证据标准
 - **profile/**：稳定事实、长期取向、学习观察；`profile/preferences.md` 是偏好摘要，`profile/work-style.md` 记录经历与形成原因，不单独作为执行规则。
 - **workflows/**：`ai-collaboration.md` 是人机协作的**唯一通用执行规范**；`INDEX.md` 负责任务分流，其他文件针对特定场景细化。不是所有任务都要跑完整流程。
+- **skills/**：可复用任务技能与第三方原始快照；按 [skills/INDEX.md](skills/INDEX.md) 匹配任务，通用协作规则不重复维护。
 - **environment/**：服务器硬件、GPU/CUDA、Python/Conda、项目环境和只读检查命令的带日期历史实测，不当作实时配置。
 - **projects/** + **STATUS.md**：当前项目及时间性状态，按真实代码、数据/日志、报告与交付证据更新。
 - **history/**：重要决策理由和已验证/未验证协作案例，不保存每次聊天的流水账。

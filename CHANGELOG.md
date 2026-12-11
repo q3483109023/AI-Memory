@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-11 · 建立 Skills 体系并导入 zh-report-humanizer
+
+- 新建 `skills/INDEX.md`，完整导入 MIT 许可的 `Red-Sa1t/zh-report-humanizer` 原始跟踪文件及许可证（固定上游提交 `f32920feb7698cf077d6b2b273db16477bdc92c2`）；更新 README、AGENTS 与 START_HERE 的技能入口。事实与技术严谨性优先于第三方文风规则；未运行第三方脚本或进行真实报告对照测试。不修改项目状态和权限。
+
 ## 2026-12-09 · 确认保真优先与非迎合式协作原则
 
 - 更新 `workflows/ai-collaboration.md` §4，明确所有协作模式不主动奉承、直接回答、以保真为先、指出可疑或错误说法的漏洞、不刻意迎合或讨好式安抚，保持独立批判性评估；同步 `profile/preferences.md` 和 `START_HERE.md`。依据为用户当日明确确认，不改变项目状态或权限。

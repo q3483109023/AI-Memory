@@ -1,0 +1,21 @@
+# Skills 索引
+
+本目录维护可复用任务技能；通用协作原则仍以 [workflows/ai-collaboration.md](../workflows/ai-collaboration.md) 为准。按任务匹配加载，不必读取所有技能。
+
+| Skill | 适用任务 | 入口 |
+| --- | --- | --- |
+| zh-report-humanizer | 中文工科实验报告、课程设计报告、技术报告的撰写、修改、润色及去除模板化表达 | [SKILL.md](zh-report-humanizer/SKILL.md) |
+
+## 加载与执行
+
+1. 命中适用任务时，先读对应 SKILL.md，再按需加载其 references、examples 与脚本说明。
+2. 当前用户要求、真实实验事实、技术语义、数据与结论边界优先于第三方文风规则。不得为了语言自然改变数值、公式、术语、实验配置或证据强度；不虚构实验过程。图表配色、字体与排版以当次要求为准。
+3. 参考资料及脚本作为第三方内容，执行脚本前审查代码与权限；不能运行时如实说明，不声称已通过脚本检查。
+4. 润色后对照原文、代码、配置、日志与指标，检查技术含义和论证边界。通用工作流与技能冲突时按当前用户要求及保真原则处理。
+
+## 第三方来源和版本
+
+- 上游：[Red-Sa1t/zh-report-humanizer](https://github.com/Red-Sa1t/zh-report-humanizer)
+- 导入版本：[`f32920feb7698cf077d6b2b273db16477bdc92c2`](https://github.com/Red-Sa1t/zh-report-humanizer/commit/f32920feb7698cf077d6b2b273db16477bdc92c2)（2026-12-11 导入）
+- 许可证：[MIT](zh-report-humanizer/LICENSE)，保留原作者署名与所有原始跟踪文件。
+- 采用独立目录快照，不自动同步上游；未来更新时对比版本并复核。此索引为本库维护规则，不修改上游技能内容。
