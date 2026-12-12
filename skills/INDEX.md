@@ -4,6 +4,7 @@
 
 | Skill | 适用任务 | 入口 |
 | --- | --- | --- |
+| humanize-skills | 多语言文本润色、学术及技术写作的自然表达 | [SKILL.md](humanize-skills/SKILL.md) |
 | zh-report-humanizer | 中文工科实验报告、课程设计报告、技术报告的撰写、修改、润色及去除模板化表达 | [SKILL.md](zh-report-humanizer/SKILL.md) |
 
 ## 加载与执行
@@ -19,3 +20,9 @@
 - 导入版本：[`f32920feb7698cf077d6b2b273db16477bdc92c2`](https://github.com/Red-Sa1t/zh-report-humanizer/commit/f32920feb7698cf077d6b2b273db16477bdc92c2)（2026-12-11 导入）
 - 许可证：[MIT](zh-report-humanizer/LICENSE)，保留原作者署名与所有原始跟踪文件。
 - 采用独立目录快照，不自动同步上游；未来更新时对比版本并复核。此索引为本库维护规则，不修改上游技能内容。
+
+### humanize-skills
+
+- 上游：[gencharitaci/humanize-skills](https://github.com/gencharitaci/humanize-skills)
+- 导入版本：[`a9f9748d067770a5be6f64b3b804f99555193964`](https://github.com/gencharitaci/humanize-skills/commit/a9f9748d067770a5be6f64b3b804f99555193964)（2026-12-12 导入）
+- 完整复制上游 `skills/humanize-skills/` 子目录，并保留 [上游许可证](humanize-skills/LICENSE.md)。
