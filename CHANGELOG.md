@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-12 — 统一技能目录
+
+- 将 `Skills/knowledge-archiver/` 原样迁移至 `skills/knowledge-archiver/`，移除大写目录；在 `skills/INDEX.md` 增加归档技能入口。保留现有第三方技能，不修改技能正文。
+
 ## 2026-12-11 · 建立 Skills 体系并导入 zh-report-humanizer
 
 - 新建 `skills/INDEX.md`，完整导入 MIT 许可的 `Red-Sa1t/zh-report-humanizer` 原始跟踪文件及许可证（固定上游提交 `f32920feb7698cf077d6b2b273db16477bdc92c2`）；更新 README、AGENTS 与 START_HERE 的技能入口。事实与技术严谨性优先于第三方文风规则；未运行第三方脚本或进行真实报告对照测试。不修改项目状态和权限。
