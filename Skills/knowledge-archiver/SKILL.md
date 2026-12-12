@@ -20,9 +20,9 @@ description: Faithfully migrate explicitly selected AI answers to standalone int
 发现原回复错误时不静默修改，可在原文之后单独标注勘误。无法取得完整原文时不得以猜测、摘要或记忆重构冒充逐字归档；明确说明缺失并请求必要原文。无法实现完全功能对等时，提供最接近的可行替代，单独说明差异及原因，不宣称四项验收全部通过。视觉重建不承诺像素级还原。
 
 ## 归档协议
-先读取目标仓库 AGENTS.md、knowledge-index.json 和现有分类；若仓库不存在或不可写，停止并说明，不写入 AI-Memory 代替。
-页面路径 pages/<category>/<date>-<slug>.html；使用稳定 ASCII slug，冲突时不覆盖，除非用户明确要求更新。索引为 JSON 数组，条目字段 id,title,category,tags,summary,date,path。日期 ISO YYYY-MM-DD，path 为相对站点根目录的路径。分类优先复用已有分类。
+先读取目标仓库 AGENTS.md、folder-index.json、knowledge-index.json 和实际目录；若仓库不存在或不可写，停止并说明，不写入 AI-Memory 代替。
+以真实多级文件夹为主要组织方式，标签仅用于搜索。用户指定目录时严格按该目录归档；未指定时匹配已有最具体的目录，不随意创建语义重复的文件夹。页面路径 pages/<一级目录>/<任意层级子目录>/<date>-<slug>.html；路径段采用小写 ASCII 字母、数字、连字符。冲突时不覆盖，除非用户明确要求更新。folder-index.json 为数组，每项包含 path（pages/ 下真实目录路径）、name（显示名称）；新增目录同步索引，空目录使用 .gitkeep。knowledge-index.json 为数组，条目字段 id,title,category,tags,summary,date,path；category 为兼容元数据，tags 为辅助检索，以 path 决定目录归属。日期 ISO YYYY-MM-DD，path 为相对站点根目录的路径。已有页面保持兼容。返回首页链接按页面深度计算。归档页面在 sandbox iframe 中运行，不依赖父页面 DOM、同源存储或权限，优先独立内联资源，必要时提供独立打开方案。
 提交前逐项验收：对照原回复与 HTML 可见正文（忽略纯技术编码差异及独立导航、元数据），核查逐字一致；核查章节、段落、列表、图表位置与表格行列；核查公式、代码、链接、数值及资源；逐一检查可视化对应关系及替代形式；逐一验证交互输入、输出、状态变化及重置。能运行浏览器测试则运行，不能则披露未实测，不将静态检查冒充运行验证。若发现可修复的不一致，先修复再提交；仍存在不可避免的差异则明确列出，不得标记为完整保真。
-优先通过单次 Git tree/commit 原子提交页面及索引；并发修改时重新读取并合并，不强推。若只能逐文件提交，先页面后索引并验证一致性。
+优先通过单次 Git tree/commit 原子提交页面、知识索引及目录索引（如需）；并发修改时重新读取并合并，不强推。若只能逐文件提交，先页面后索引并验证一致性。
 提交后重新读取文件核验，检查部署状态（若接口可用），返回标题、分类、提交链接、Pages 地址及四项验收的实际状态、替代实现和未验证事项。未验证上线不得宣称上线。公开 Pages 地址通常为 https://q3483109023.github.io/Knowledge-Hub/ 加页面路径。
 跨会话使用时先读取本 Skill；不能假定仓库 Skill 自动加载。
