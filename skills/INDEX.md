@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | experiment-report-optimizer | 工科课程实验报告统一入口：按需编排事实核查、结构、证据写作、图表、语言、审查及排版 | [SKILL.md](experiment-report-optimizer/SKILL.md) |
 | knowledge-archiver | 将对话回复按原文、结构、视觉及交互保真规范归档到 Knowledge Hub | [SKILL.md](knowledge-archiver/SKILL.md) |
+| avoid-ai-writing | 英文写作模式、篇章结构与模板化表达审计及针对性润色；中文仅作辅助参考 | [SKILL.md](avoid-ai-writing/SKILL.md) |
 | humanize-skills | 多语言文本润色、学术及技术写作的自然表达 | [SKILL.md](humanize-skills/SKILL.md) |
 | zh-report-humanizer | 中文工科实验报告、课程设计报告、技术报告的撰写、修改、润色及去除模板化表达 | [SKILL.md](zh-report-humanizer/SKILL.md) |
 | academic-paper-formatter | 依据学校 Word 模板分析、排版及审计中文学位论文，复核结构与引文 | [SKILL.md](academic-paper-formatter/SKILL.md) |
@@ -53,3 +54,10 @@
 - 许可证：[CC BY-NC-SA 4.0](supervisor-skills/LICENSE)，[完整条款](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)。限非商业用途，保留署名；改编须遵循相同许可。
 - 将上游 `skills/` 的全部 77 个原始跟踪文件及根许可证完整复制到 `skills/supervisor-skills/`，文件内容不变；10 个子目录分别为独立技能，按需读取对应入口，不将集合根目录视为单一技能。原始说明中指向未导入的 handbook、others 等目录的链接请在固定上游提交查阅。
 - 上游 `others/drawio-reconstruction/` 不在此次技能目录导入范围；不安装 Ducktor 插件、不执行第三方脚本，不宣称实际科研任务测试已通过。
+
+### avoid-ai-writing
+
+- 上游：[conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)，版本 v3.41.0。
+- 固定提交：[`4c6a9b40216e6e1f39748a70e884bc2d2a9a9b44`](https://github.com/conorbronsdon/avoid-ai-writing/commit/4c6a9b40216e6e1f39748a70e884bc2d2a9a9b44)（2026-12-13 导入）。
+- 完整复制上游 `skills/avoid-ai-writing/` 的 16 个跟踪文件及根目录 [LICENSE](avoid-ai-writing/LICENSE)、[NOTICE](avoid-ai-writing/NOTICE.md)，共 18 个文件，逐文件核对 Git Blob SHA；原始内容不变。
+- 规则与检测器主要针对英文校准；中文实验报告仍优先使用 zh-report-humanizer，不将检测结果视为作者身份或学术诚信证明。未执行第三方脚本，不宣称已通过实际任务测试。
