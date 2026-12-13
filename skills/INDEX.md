@@ -7,6 +7,7 @@
 | knowledge-archiver | 将对话回复按原文、结构、视觉及交互保真规范归档到 Knowledge Hub | [SKILL.md](knowledge-archiver/SKILL.md) |
 | humanize-skills | 多语言文本润色、学术及技术写作的自然表达 | [SKILL.md](humanize-skills/SKILL.md) |
 | zh-report-humanizer | 中文工科实验报告、课程设计报告、技术报告的撰写、修改、润色及去除模板化表达 | [SKILL.md](zh-report-humanizer/SKILL.md) |
+| academic-paper-formatter | 依据学校 Word 模板分析、排版及审计中文学位论文，复核结构与引文 | [SKILL.md](academic-paper-formatter/SKILL.md) |
 
 ## 加载与执行
 
@@ -27,3 +28,9 @@
 - 上游：[gencharitaci/humanize-skills](https://github.com/gencharitaci/humanize-skills)
 - 导入版本：[`a9f9748d067770a5be6f64b3b804f99555193964`](https://github.com/gencharitaci/humanize-skills/commit/a9f9748d067770a5be6f64b3b804f99555193964)（2026-12-12 导入）
 - 完整复制上游 `skills/humanize-skills/` 子目录，并保留 [上游许可证](humanize-skills/LICENSE.md)。
+
+### academic-paper-formatter
+
+- 来源：用户提供的 `academic-paper-formatter-0.1.1.zip`；版本 v0.1.1，压缩包标记的源提交 `bbdd12b83a596bb4e967c0131a17af80038ac310`（2026-12-13 导入）。
+- 许可证：[MIT](academic-paper-formatter/LICENSE)；完整保留原包的 11 个文件，逐文件核对 Git Blob SHA。
+- 本包仅包含 Skill 文档及元数据，不包含其配套 MCP Server 或 CLI 脚本；实际执行相关工具需另行配置，不得宣称已安装或测试。

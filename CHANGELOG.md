@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-13 — 导入 academic-paper-formatter
+
+- 完整导入用户提供的 v0.1.1 技能包至 `skills/academic-paper-formatter/`，保留 MIT 许可、全部 11 个原始文件及目录结构，并更新技能索引。逐文件 Git Blob SHA 与原压缩包一致；未安装或运行配套 MCP Server、CLI。
+
 ## 2026-12-12 — 统一技能目录
 
 - 将 `Skills/knowledge-archiver/` 原样迁移至 `skills/knowledge-archiver/`，移除大写目录；在 `skills/INDEX.md` 增加归档技能入口。保留现有第三方技能，不修改技能正文。
