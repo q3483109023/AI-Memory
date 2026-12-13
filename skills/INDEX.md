@@ -8,6 +8,16 @@
 | humanize-skills | 多语言文本润色、学术及技术写作的自然表达 | [SKILL.md](humanize-skills/SKILL.md) |
 | zh-report-humanizer | 中文工科实验报告、课程设计报告、技术报告的撰写、修改、润色及去除模板化表达 | [SKILL.md](zh-report-humanizer/SKILL.md) |
 | academic-paper-formatter | 依据学校 Word 模板分析、排版及审计中文学位论文，复核结构与引文 | [SKILL.md](academic-paper-formatter/SKILL.md) |
+| benchmark-paper-template | Benchmark 与 Evaluation 论文的评估逻辑及实验设计 | [SKILL.md](supervisor-skills/benchmark-paper-template/SKILL.md) |
+| deep-research | 多视角文献检索、引用核验与综述综合 | [SKILL.md](supervisor-skills/deep-research/SKILL.md) |
+| figure-designer | 科研动机图、方法总览图和实验结果图的设计 | [SKILL.md](supervisor-skills/figure-designer/SKILL.md) |
+| idea-evaluator | 研究 Idea、创新性、可行性与致命缺陷评估 | [SKILL.md](supervisor-skills/idea-evaluator/SKILL.md) |
+| intro-drafter | 论文 Introduction 的逻辑构建与正文起草 | [SKILL.md](supervisor-skills/intro-drafter/SKILL.md) |
+| paper-polish | 保留原意的学术语言润色与投稿英文表达 | [SKILL.md](supervisor-skills/paper-polish/SKILL.md) |
+| paper-writer | 基于可核验证据撰写论文正文 | [SKILL.md](supervisor-skills/paper-writer/SKILL.md) |
+| pre-submission-reviewer | 投稿前结构、论证、语言与规范审查 | [SKILL.md](supervisor-skills/pre-submission-reviewer/SKILL.md) |
+| tech-paper-template | 技术类论文的完整逻辑链与写作骨架 | [SKILL.md](supervisor-skills/tech-paper-template/SKILL.md) |
+| vibe-research-workflow | AI 辅助科研工作流与任务分工 | [SKILL.md](supervisor-skills/vibe-research-workflow/SKILL.md) |
 
 ## 加载与执行
 
@@ -34,3 +44,11 @@
 - 来源：用户提供的 `academic-paper-formatter-0.1.1.zip`；版本 v0.1.1，压缩包标记的源提交 `bbdd12b83a596bb4e967c0131a17af80038ac310`（2026-12-13 导入）。
 - 许可证：[MIT](academic-paper-formatter/LICENSE)；完整保留原包的 11 个文件，逐文件核对 Git Blob SHA。
 - 本包仅包含 Skill 文档及元数据，不包含其配套 MCP Server 或 CLI 脚本；实际执行相关工具需另行配置，不得宣称已安装或测试。
+
+### Supervisor-Skills
+
+- 上游：[HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)，作者 Yuyu Luo 与贡献者。
+- 固定版本：[364d96236dab51eacbeb45bcfb56ebd7e3938d5c](https://github.com/HKUSTDial/Supervisor-Skills/commit/364d96236dab51eacbeb45bcfb56ebd7e3938d5c)（2026-12-13 导入）。
+- 许可证：[CC BY-NC-SA 4.0](supervisor-skills/LICENSE)，[完整条款](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)。限非商业用途，保留署名；改编须遵循相同许可。
+- 将上游 `skills/` 的全部 77 个原始跟踪文件及根许可证完整复制到 `skills/supervisor-skills/`，文件内容不变；10 个子目录分别为独立技能，按需读取对应入口，不将集合根目录视为单一技能。原始说明中指向未导入的 handbook、others 等目录的链接请在固定上游提交查阅。
+- 上游 `others/drawio-reconstruction/` 不在此次技能目录导入范围；不安装 Ducktor 插件、不执行第三方脚本，不宣称实际科研任务测试已通过。

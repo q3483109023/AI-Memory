@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-13 — 导入 Supervisor-Skills
+
+- 固定上游 `HKUSTDial/Supervisor-Skills@364d96236dab51eacbeb45bcfb56ebd7e3938d5c`，完整复制其 `skills/` 下 10 个独立技能、77 个原始跟踪文件及根许可证至 `skills/supervisor-skills/`（共 78 个文件），保留 CC BY-NC-SA 4.0 署名与许可，逐文件 Git Blob SHA 校验一致；在技能索引添加 10 个独立入口。未导入 `others/`、未安装插件、未运行第三方脚本或任务测试。不修改现有技能内容。
+
 ## 2026-12-13 — 导入 academic-paper-formatter
 
 - 完整导入用户提供的 v0.1.1 技能包至 `skills/academic-paper-formatter/`，保留 MIT 许可、全部 11 个原始文件及目录结构，并更新技能索引。逐文件 Git Blob SHA 与原压缩包一致；未安装或运行配套 MCP Server、CLI。
