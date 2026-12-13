@@ -6,7 +6,7 @@
 1. 先读 `START_HERE.md`。**复杂协作任务先读 `workflows/ai-collaboration.md` 作为唯一通用执行协议**，按实际任务切换执行、学习、研究决策、审查或快速回答模式；科研/课程项目再读 `STATUS.md` 和对应 `projects/*.md`。
 2. 涉及 GPU、CUDA、Conda、PyTorch、远程训练或部署时先读 `environment/deep-learning.md`，区分历史实测与当前环境，不跨项目混写依赖版本。
 3. 判断任务场景：需要个人资料时读 `profile/`；需要具体工作方法时从 `workflows/INDEX.md` 只加载相关协议；需要理解曾为何改方向时读 `history/decisions.md`。
-   - 涉及可复用任务技能时，从 `skills/INDEX.md` 匹配并读取对应 `SKILL.md` 及必要依赖；中文工科实验报告撰写、润色和修改优先加载 `zh-report-humanizer`，以实验事实和技术严谨性为先。
+   - 涉及可复用任务技能时，从 `skills/INDEX.md` 匹配并读取对应 `SKILL.md` 及必要依赖；中文工科实验报告撰写、修改、优化与审查优先加载 `skills/experiment-report-optimizer/SKILL.md`，由其按需编排事实、结构、图表、表达及排版技能，以课程要求和真实实验事实为先。
 4. 时间性强的内容必须查本次对话/最新仓库/本地真实日志；GitHub 有代码不等于本地有权重或 GPU 执行成功。
 5. 对外生成简历或研究材料须重新核实成绩、获奖、个人贡献、论文指标、导师培养要求，不可把内部自述直接当作官方认证。
 6. 用户当前明确指令优先；工作性“认知特点”只是对历史求助/理解偏好的观察，**不是人格或医学诊断**。

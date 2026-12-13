@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-13 — 建立 experiment-report-optimizer 编排技能
+
+- 新建课程实验报告统一入口，含四种任务路由、S0–S7 阶段门禁、证据与分析规范、图表与排版验收、路由案例；更新技能索引、AGENTS、START_HERE 的默认入口。保留既有技能原文及许可，不引入新运行依赖。真实报告端到端效果待验证。
+
 ## 2026-12-13 — 导入 Supervisor-Skills
 
 - 固定上游 `HKUSTDial/Supervisor-Skills@364d96236dab51eacbeb45bcfb56ebd7e3938d5c`，完整复制其 `skills/` 下 10 个独立技能、77 个原始跟踪文件及根许可证至 `skills/supervisor-skills/`（共 78 个文件），保留 CC BY-NC-SA 4.0 署名与许可，逐文件 Git Blob SHA 校验一致；在技能索引添加 10 个独立入口。未导入 `others/`、未安装插件、未运行第三方脚本或任务测试。不修改现有技能内容。

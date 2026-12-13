@@ -30,5 +30,5 @@
 - **稳定偏好与禁忌**：[profile/preferences.md](profile/preferences.md)（期望、表达方式、场景边界和明确反对的做法）。
 - **工作方法与已实践经验**：[profile/work-style.md](profile/work-style.md)（从任务目标反推流程、GitHub+服务器协作、实验验收和历史方法演变）。
 - 对应协作协议：[workflows/INDEX.md](workflows/INDEX.md)；重要决策演变：[history/decisions.md](history/decisions.md)。
-- **可复用任务技能**：[skills/INDEX.md](skills/INDEX.md)，中文工科实验报告撰写、修改、润色时按需加载 zh-report-humanizer。
+- **可复用任务技能**：[skills/INDEX.md](skills/INDEX.md)，中文工科实验报告撰写、修改、优化、审查时优先加载 [experiment-report-optimizer](skills/experiment-report-optimizer/SKILL.md)，由它按任务路由调用现有技能。
 - 每次重要任务完成按 [UPDATE_PROMPT.md](UPDATE_PROMPT.md) 更新；**不自动把本库复制到公开上下文**。
