@@ -4,6 +4,7 @@
 
 | Skill | 适用任务 | 入口 |
 | --- | --- | --- |
+| runtime-source-learning | 复杂软件项目理解：UML 结构/行为建模、运行时对象图、真实源码调用链、算法可视化与独立推演 | [SKILL.md](runtime-source-learning/SKILL.md) |
 | experiment-report-optimizer | 工科课程实验报告统一入口：按需编排事实核查、结构、证据写作、图表、语言、审查及排版 | [SKILL.md](experiment-report-optimizer/SKILL.md) |
 | knowledge-archiver | 将对话回复按原文、结构、视觉及交互保真规范归档到 Knowledge Hub | [SKILL.md](knowledge-archiver/SKILL.md) |
 | avoid-ai-writing | 英文写作模式、篇章结构与模板化表达审计及针对性润色；中文仅作辅助参考 | [SKILL.md](avoid-ai-writing/SKILL.md) |

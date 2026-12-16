@@ -31,4 +31,5 @@
 - **工作方法与已实践经验**：[profile/work-style.md](profile/work-style.md)（从任务目标反推流程、GitHub+服务器协作、实验验收和历史方法演变）。
 - 对应协作协议：[workflows/INDEX.md](workflows/INDEX.md)；重要决策演变：[history/decisions.md](history/decisions.md)。
 - **可复用任务技能**：[skills/INDEX.md](skills/INDEX.md)，中文工科实验报告撰写、修改、优化、审查时优先加载 [experiment-report-optimizer](skills/experiment-report-optimizer/SKILL.md)，由它按任务路由调用现有技能。
+- **复杂软件项目学习与源码理解**：优先加载 [runtime-source-learning](skills/runtime-source-learning/SKILL.md)，以 UML 建立结构与行为模型、源码追踪验证、算法可视化补充、独立推演验收。
 - 每次重要任务完成按 [UPDATE_PROMPT.md](UPDATE_PROMPT.md) 更新；**不自动把本库复制到公开上下文**。
