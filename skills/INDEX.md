@@ -21,6 +21,10 @@
 | tech-paper-template | 技术类论文的完整逻辑链与写作骨架 | [SKILL.md](supervisor-skills/tech-paper-template/SKILL.md) |
 | vibe-research-workflow | AI 辅助科研工作流与任务分工 | [SKILL.md](supervisor-skills/vibe-research-workflow/SKILL.md) |
 
+| investigate-codebase | 基于证据的源码调查、执行路径与验证 | [SKILL.md](investigate-codebase/SKILL.md) |
+| codebase-knowledge-builder | 源码知识构建、架构与行为文档 | [SKILL.md](codebase-knowledge-builder/SKILL.md) |
+| simulation-walkthrough | 源码、图解与叙事同步的交互式教学 | [SKILL.md](simulation-walkthrough/SKILL.md) |
+
 ## 加载与执行
 
 1. 命中适用任务时，先读对应 SKILL.md，再按需加载其 references、examples 与脚本说明。课程实验报告撰写、优化或审查优先读 experiment-report-optimizer，由其选择子技能，避免重复加载或套用投稿规范。
@@ -61,3 +65,11 @@
 - 固定提交：[`4c6a9b40216e6e1f39748a70e884bc2d2a9a9b44`](https://github.com/conorbronsdon/avoid-ai-writing/commit/4c6a9b40216e6e1f39748a70e884bc2d2a9a9b44)（2026-12-13 导入）。
 - 完整复制上游 `skills/avoid-ai-writing/` 的 16 个跟踪文件及根目录 [LICENSE](avoid-ai-writing/LICENSE)、[NOTICE](avoid-ai-writing/NOTICE.md)，共 18 个文件，逐文件核对 Git Blob SHA；原始内容不变。
 - 规则与检测器主要针对英文校准；中文实验报告仍优先使用 zh-report-humanizer，不将检测结果视为作者身份或学术诚信证明。未执行第三方脚本，不宣称已通过实际任务测试。
+
+
+### 源码理解技能（2026-12-16）
+
+- investigate-codebase：上游 [Data-System-School/agent-skills](https://github.com/Data-System-School/agent-skills/tree/a117418ab3596c59d641cab4cb89bdbe560fb277)，固定提交 `a117418ab3596c59d641cab4cb89bdbe560fb277`；保留原始技能目录及 MIT LICENSE。
+- codebase-knowledge-builder：上游 [OthmanAdi/codebase-knowledge-builder](https://github.com/OthmanAdi/codebase-knowledge-builder/tree/b01f40c5aef4eb8f6c52c664fe19b33e661c7abd)，固定提交 `b01f40c5aef4eb8f6c52c664fe19b33e661c7abd`；保留原始技能目录及 MIT LICENSE。
+- simulation-walkthrough：上游 [techczech/simulation-walkthrough](https://github.com/techczech/simulation-walkthrough/tree/ff721f3d41f50b007184ae966385366993dd4b94)，固定提交 `ff721f3d41f50b007184ae966385366993dd4b94`；保留全部上游跟踪文件；README 声明 MIT，未发现独立 LICENSE 文件。
+- 原始文件逐一核验 Git Blob SHA；导入不等于安装运行环境，不自动执行第三方脚本。
