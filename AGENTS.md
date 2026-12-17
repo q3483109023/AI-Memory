@@ -6,6 +6,7 @@
 1. 先读 `START_HERE.md`。**复杂协作任务先读 `workflows/ai-collaboration.md` 作为唯一通用执行协议**，按实际任务切换执行、学习、研究决策、审查或快速回答模式；科研/课程项目再读 `STATUS.md` 和对应 `projects/*.md`。
 2. 涉及 GPU、CUDA、Conda、PyTorch、远程训练或部署时先读 `environment/deep-learning.md`，区分历史实测与当前环境，不跨项目混写依赖版本。
 3. 判断任务场景：需要个人资料时读 `profile/`；需要具体工作方法时从 `workflows/INDEX.md` 只加载相关协议；需要理解曾为何改方向时读 `history/decisions.md`。
+   - 涉及成篇内容撰写、续写、改写、润色或 PPT 文案时，生成正文前必须加载 `skills/writing-principles/SKILL.md`，作为写作约束；专业任务仍由对应 Skill 主导。逐字归档、引文和代码等保护内容不改写。
    - 涉及可复用任务技能时，从 `skills/INDEX.md` 匹配并读取对应 `SKILL.md` 及必要依赖；中文工科实验报告撰写、修改、优化与审查优先加载 `skills/experiment-report-optimizer/SKILL.md`，由其按需编排事实、结构、图表、表达及排版技能，以课程要求和真实实验事实为先。
    - 涉及理解真实软件项目、系统运行时、源码调用链、UML 或算法运行机制时，优先加载 `skills/runtime-source-learning/SKILL.md`；默认以运行时对象关系图与真实源码调用链为核心，按需使用算法可视化，并用独立推演验收。
 4. 时间性强的内容必须查本次对话/最新仓库/本地真实日志；GitHub 有代码不等于本地有权重或 GPU 执行成功。

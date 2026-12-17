@@ -10,6 +10,8 @@ metadata:
 
 ## 1. 适用范围与原则
 
+涉及正文起草、续写或修改时，必须在写作之前加载 [writing-principles](../writing-principles/SKILL.md)，其通用内容与语言约束贯穿各阶段；本 Skill 仍负责具体编排。
+
 本 Skill 是课程实验报告统一入口，不是新的润色器、自动训练器或学位论文模板。目标是满足课程评分要求、保证技术事实和论证正确、图文一致、交付可用成果。简单概念问答、单纯训练代码、正式投稿论文不默认进入本流程。先读 [通用协作协议](../../workflows/ai-collaboration.md)、[课程交付规范](../../workflows/coursework-delivery.md) 相关条款；按需读 [实验规范](../../workflows/dataset-experiments.md)，本轮已读材料不重复加载。
 
 - 老师任务书、评分细则、模板及用户本轮明确要求决定交付；一手实测证据决定事实。不能以用户期望替代证据；冲突明确指出，不猜测。
