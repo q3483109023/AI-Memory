@@ -4,6 +4,7 @@
 
 | Skill | 适用任务 | 入口 |
 | --- | --- | --- |
+| academic-ppt-design | 学术汇报、课程答辩及文献分享 PPT 的内容驱动设计、去模板化与视觉审查 | [SKILL.md](academic-ppt-design/SKILL.md) |
 | runtime-source-learning | 复杂软件项目理解：UML 结构/行为建模、运行时对象图、真实源码调用链、算法可视化与独立推演 | [SKILL.md](runtime-source-learning/SKILL.md) |
 | experiment-report-optimizer | 工科课程实验报告统一入口：按需编排事实核查、结构、证据写作、图表、语言、审查及排版 | [SKILL.md](experiment-report-optimizer/SKILL.md) |
 | knowledge-archiver | 将对话回复按原文、结构、视觉及交互保真规范归档到 Knowledge Hub | [SKILL.md](knowledge-archiver/SKILL.md) |
@@ -62,3 +63,9 @@
 - 固定提交：[`4c6a9b40216e6e1f39748a70e884bc2d2a9a9b44`](https://github.com/conorbronsdon/avoid-ai-writing/commit/4c6a9b40216e6e1f39748a70e884bc2d2a9a9b44)（2026-12-13 导入）。
 - 完整复制上游 `skills/avoid-ai-writing/` 的 16 个跟踪文件及根目录 [LICENSE](avoid-ai-writing/LICENSE)、[NOTICE](avoid-ai-writing/NOTICE.md)，共 18 个文件，逐文件核对 Git Blob SHA；原始内容不变。
 - 规则与检测器主要针对英文校准；中文实验报告仍优先使用 zh-report-humanizer，不将检测结果视为作者身份或学术诚信证明。未执行第三方脚本，不宣称已通过实际任务测试。
+
+### academic-ppt-design
+
+- 上游：[hanekawaichi37/academic-ppt-design-skill](https://github.com/hanekawaichi37/academic-ppt-design-skill)（研呈）。
+- 固定提交：[`3aa555e6aa5296c55e22190849c13b72789914ba`](https://github.com/hanekawaichi37/academic-ppt-design-skill/commit/3aa555e6aa5296c55e22190849c13b72789914ba)（2026-12-17 导入）。
+- 完整复制上游 `skills/academic-ppt-design/` 的 6 个跟踪文件及根目录 [MIT 许可证](academic-ppt-design/LICENSE)，共 7 个文件，逐文件 Git Blob SHA 一致。原始内容不变；未导入仓库外层 README、示例和打包检查脚本，未安装额外制作工具或执行任务测试。

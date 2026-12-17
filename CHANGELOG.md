@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-17 — 导入 academic-ppt-design
+
+- 按用户要求完整复制研呈学术 PPT 设计 Skill 子目录及 MIT 许可证（7 个文件），固定上游 `hanekawaichi37/academic-ppt-design-skill@3aa555e6aa5296c55e22190849c13b72789914ba`，逐文件 Blob SHA 校验一致；更新技能索引。未执行第三方脚本或实际 PPT 生成测试。
+
 ## 2026-12-16 — 建立 runtime-source-learning 技能
 
 - 根据用户明确确认的 UML + 源码追踪 + 算法可视化 + 独立推演方法，新建复杂项目学习入口、四份按需参考及迁移案例；接入技能索引、AGENTS 和 START_HERE。默认优先运行时对象关系图与真实调用链，HTML 为按需补充，区分实测、源码推导和模拟。不改现有项目与技能，不宣称跨项目端到端验证已完成。
