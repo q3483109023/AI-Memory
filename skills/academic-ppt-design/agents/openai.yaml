@@ -1,6 +1,6 @@
 interface:
-  display_name: "Academic PPT Design｜研呈"
-  short_description: "改善学术PPT的AI模板感，为研究内容设计清晰、有风格的可编辑幻灯片"
-  default_prompt: "Use $academic-ppt-design to make my academic presentation clearer and more visually distinctive while keeping its evidence and editable content intact."
+  display_name: "PPT 制作原则｜避免的行为"
+  short_description: "学术PPT制作的负面约束，避免模板化设计、空泛文案和视觉噪声"
+  default_prompt: "Use $academic-ppt-design as negative constraints when creating or revising slides. Avoid the listed behaviors without imposing a fixed design workflow or style."
 policy:
   allow_implicit_invocation: true

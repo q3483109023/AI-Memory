@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-17 — 精简 academic-ppt-design
+
+- 按用户要求改编为仅提供 PPT 制作负面约束的原则 Skill，删除原参考文档和制作流程，不规定固定风格；同步技能索引及调用元数据，保留 MIT 许可证和上游来源。未进行实际 PPT 生成测试。
+
 ## 2026-12-17 — 导入 academic-ppt-design
 
 - 按用户要求完整复制研呈学术 PPT 设计 Skill 子目录及 MIT 许可证（7 个文件），固定上游 `hanekawaichi37/academic-ppt-design-skill@3aa555e6aa5296c55e22190849c13b72789914ba`，逐文件 Blob SHA 校验一致；更新技能索引。未执行第三方脚本或实际 PPT 生成测试。
