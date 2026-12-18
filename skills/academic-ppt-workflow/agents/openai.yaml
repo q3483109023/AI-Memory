@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术 PPT 需求澄清与制作"
+  short_description: "分轮明确汇报目标与排版要求，确认蓝图和样页后制作并检查全稿"
+  default_prompt: "请使用 $academic-ppt-workflow 引导我明确本次汇报的需求和学术排版规范，再设计蓝图并制作 PPT。"

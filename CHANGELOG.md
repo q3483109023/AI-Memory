@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-18 — 新增 academic-ppt-workflow
+
+- 将 HuaDB 汇报复盘后的需求澄清与排版 Prompt 整理成学术 PPT 制作流程，接入技能索引，沿用 writing-principles 和 academic-ppt-design 的约束。
+
 ## 2026-12-17 — 建立 writing-principles 写作前置约束
 
 - 整合 zh-report-humanizer、avoid-ai-writing 与用户关于平实理性表达的讨论，新建独立写作原则 Skill，区分事实与证据硬约束、词汇与语义构式、反模板化、语域及编辑保真规则；接入 AGENTS、START_HERE、通用协作协议、技能索引和报告编排入口。保留现有第三方技能原文，不新增脚本；未进行实际跨模型写作测试。

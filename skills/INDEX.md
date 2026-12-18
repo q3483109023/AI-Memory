@@ -5,6 +5,7 @@
 | Skill | 适用任务 | 入口 |
 | --- | --- | --- |
 | writing-principles | 所有成篇内容、报告、论文、PPT 文案和讲稿的写作前置约束：真实证据、关系词汇、平实自然与语域适配 | [SKILL.md](writing-principles/SKILL.md) |
+| academic-ppt-workflow | 学术 PPT 制作入口：分轮澄清需求，确认字体与版式、逐页蓝图和样页，制作并验收全稿 | [SKILL.md](academic-ppt-workflow/SKILL.md) |
 | academic-ppt-design | PPT 制作负面约束：避免 AI 模板化、过度装饰、机械排版、空泛文案和失实图表 | [SKILL.md](academic-ppt-design/SKILL.md) |
 | runtime-source-learning | 复杂软件项目理解：UML 结构/行为建模、运行时对象图、真实源码调用链、算法可视化与独立推演 | [SKILL.md](runtime-source-learning/SKILL.md) |
 | experiment-report-optimizer | 工科课程实验报告统一入口：按需编排事实核查、结构、证据写作、图表、语言、审查及排版 | [SKILL.md](experiment-report-optimizer/SKILL.md) |
