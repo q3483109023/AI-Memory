@@ -8,6 +8,7 @@
 | academic-ppt-workflow | 学术 PPT 制作入口：分轮澄清需求，确认字体与版式、逐页蓝图和样页，制作并验收全稿 | [SKILL.md](academic-ppt-workflow/SKILL.md) |
 | academic-ppt-design | PPT 制作负面约束：避免 AI 模板化、过度装饰、机械排版、空泛文案和失实图表 | [SKILL.md](academic-ppt-design/SKILL.md) |
 | runtime-source-learning | 复杂软件项目理解：UML 结构/行为建模、运行时对象图、真实源码调用链、算法可视化与独立推演 | [SKILL.md](runtime-source-learning/SKILL.md) |
+| runtime-code-explanation | 面向学习者的运行时源码讲解：沿一个真实场景逐函数展示调用、参数来源、具体数据、关键代码、状态变化和返回路径；适合局部机制与实验实现 | [SKILL.md](runtime-code-explanation/SKILL.md) |
 | experiment-report-optimizer | 工科课程实验报告统一入口：按需编排事实核查、结构、证据写作、图表、语言、审查及排版 | [SKILL.md](experiment-report-optimizer/SKILL.md) |
 | knowledge-archiver | 将对话回复按原文、结构、视觉及交互保真规范归档到 Knowledge Hub | [SKILL.md](knowledge-archiver/SKILL.md) |
 | avoid-ai-writing | 英文写作模式、篇章结构与模板化表达审计及针对性润色；中文仅作辅助参考 | [SKILL.md](avoid-ai-writing/SKILL.md) |
