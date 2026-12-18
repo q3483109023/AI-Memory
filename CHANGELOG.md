@@ -1,5 +1,9 @@
 # 记忆库更新记录
 
+## 2026-12-18 — 新增 runtime-code-explanation
+
+- 将 HuaDB 运行时源码学习中用户认可的逐函数讲解方式提炼为独立 Skill：用一个真实场景串联执行主体、调用链、关键源码、具体数据与状态变化，在调用处展开局部算法；接入技能索引和 runtime-source-learning 的讲解入口，不重复全项目建模。仅新增方法规范，未进行跨项目效果验证。
+
 ## 2026-12-18 — 新增 academic-ppt-workflow
 
 - 将 HuaDB 汇报复盘后的需求澄清与排版 Prompt 整理成学术 PPT 制作流程，接入技能索引，沿用 writing-principles 和 academic-ppt-design 的约束。
