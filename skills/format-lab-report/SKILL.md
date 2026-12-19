@@ -111,3 +111,13 @@ description: 对已有中文课程实验报告进行 Word 排版规范化，保�
 - Word 实现：使用原生可编辑 OMML，简单符号可规范排写；禁止把 LaTeX 源码直接显示为正文或把可编辑公式转为截图；保留原始公式图片并标记无法无损转换的情况。正文批量字体设置不得覆盖数学字体。行内公式不得浮动或人为偏移基线。
 - 验收：逐个核查数学含义、符号、上下标、分式、矩阵、编号、基线、行距、裁切及可编辑性；保留原始数据与表达含义。无法验证的项目明确说明。
 参考 IEEE Editing Mathematics: https://ieeeauthorcenter.ieee.org/wp-content/uploads/Editing-Mathematics.pdf ；Wiley Preparing Mathematics in Word: https://authorservices-ppd.wiley.com/author-resources/book-authors/prepare-your-manuscript/preparing-mathematics-in-word.html 。字号、间距为本 Skill 执行参数。
+
+## 12. 程序代码专项排版（优先于正文英文及普通表格字体规则）
+- 区分行内代码、独立代码块、终端命令/输出及伪代码。行内标识符、文件路径、函数名和命令使用 Consolas 11磅（缺失时全文统一 Courier New），黑色、无底纹、随正文基线排列，不加反引号作为显示标记。中文注释用宋体。
+- 独立代码块采用可编辑文本，Consolas 10.5磅，缺失时统一 Courier New 10.5磅；中文注释宋体同字号。左对齐、单倍行距、段内各行间距0、首行缩进0；保留原始代码缩进、空行、大小写、半角标点和所有字符。禁止智能引号、自动编号、自动更正、两端对齐及正文23磅固定行距覆盖代码。
+- 视觉样式：默认白底、黑字，仅代码块整体顶底各0.5磅浅灰线，无竖线、无逐行边框、无深灰底纹；块内上下各6磅、左右各8磅，块外段前后各6磅，整体不超出版心。可用专用段落样式或无竖线单单元格容器实现，禁止被数据表三线表及居中规则覆盖。
+- 短代码片段（约10行以内且无需引用）可不编号；需要引用的独立代码清单采用“代码 3-1 题名”上方居中、五号宋体/Times New Roman，按章编号；保留既有题注，不擅自新增内容性标题。行号可选，仅用于需要逐行引用的代码，行号不得成为可复制源码的一部分。
+- 长行优先在不改变代码字符的情况下视觉软换行，续行悬挂对齐并可标示续行；不拆分标识符或字符串，不擅自重构源码。必要时缩至10磅或横向页面。短块尽量同页，长块在完整代码行之间分页，不截断行、不留孤立题注。不得擅自删减或迁移原代码至附录。
+- 终端命令、日志和伪代码沿用等宽及留白规范，保留原始输出对齐。代码块默认不使用彩色语法高亮；若课程明确要求则采用可灰度打印的克制配色。
+- 验收：逐块核对源码字符及缩进，检查字体、行距、边框、留白、长行、分页、可复制性；禁止截图替代原有可编辑代码。无法验证则说明。
+参考：北达科他州立大学 Listings & Code https://www.ndsu.edu/cfwriters/disquisitions/dqkb/listings-and-code ；田纳西理工大学研究生论文格式 https://www.tntech.edu/graduatestudies/etd/general.php ；德累斯顿工业大学论文指南 https://tu-dresden.de/ing/informatik/smt/cgv/studium/studentische-arbeiten/wie-schreibe-ich-eine-abschlussarbeit?set_language=en ；坦佩雷理工大学论文模板 https://www.overleaf.com/latex/templates/tampere-university-of-technology-master-of-science-thesis/tgzznhztkqbz 。具体留白、线宽、Consolas及字号为本 Skill 的执行参数，非各校统一强制要求。
