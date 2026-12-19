@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文文本润色与去 AI 味"
+  short_description: "只润色已有中文，保留原意、语气和个人文风，删去冗余和套话"
+  default_prompt: "请用 $zh-text-polisher 润色以下中文，保留原意和语气，直接给出修改后的正文。"

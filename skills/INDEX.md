@@ -5,6 +5,7 @@
 | Skill | 适用任务 | 入口 |
 | --- | --- | --- |
 | writing-principles | 所有成篇内容、报告、论文、PPT 文案和讲稿的写作前置约束：真实证据、关系词汇、平实自然与语域适配 | [SKILL.md](writing-principles/SKILL.md) |
+| zh-text-polisher | 仅润色已有中文、去 AI 味或标出模板化表达。最小修改，保留原意、判断强度、个人语气与格式 | [SKILL.md](zh-text-polisher/SKILL.md) |
 | academic-ppt-workflow | 学术 PPT 制作入口：分轮澄清需求，确认字体与版式、逐页蓝图和样页，制作并验收全稿 | [SKILL.md](academic-ppt-workflow/SKILL.md) |
 | academic-ppt-design | PPT 制作负面约束：避免 AI 模板化、过度装饰、机械排版、空泛文案和失实图表 | [SKILL.md](academic-ppt-design/SKILL.md) |
 | runtime-source-learning | 复杂软件项目理解：UML 结构/行为建模、运行时对象图、真实源码调用链、算法可视化与独立推演 | [SKILL.md](runtime-source-learning/SKILL.md) |
@@ -28,7 +29,7 @@
 
 ## 加载与执行
 
-1. 撰写、续写、改写或润色成篇内容之前，必须读取 writing-principles；再加载对应专业 Skill，避免重复润色。命中适用任务时，先读对应 SKILL.md，再按需加载其 references、examples 与脚本说明。课程实验报告撰写、优化或审查优先读 experiment-report-optimizer，由其选择子技能，避免重复加载或套用投稿规范。
+1. 撰写、续写、改写或润色成篇内容之前，必须读取 writing-principles；再加载对应专业 Skill，避免重复润色。仅润色已有中文或检查措辞时，选用 [zh-text-polisher](zh-text-polisher/SKILL.md)，无需扩写或重做实验分析。命中适用任务时，先读对应 SKILL.md，再按需加载其 references、examples 与脚本说明。课程实验报告撰写、优化或审查优先读 experiment-report-optimizer，由其选择子技能，避免重复加载或套用投稿规范。
 2. 当前用户要求、真实实验事实、技术语义、数据与结论边界优先于第三方文风规则。不得为了语言自然改变数值、公式、术语、实验配置或证据强度；不虚构实验过程。图表配色、字体与排版以当次要求为准。
 3. 参考资料及脚本作为第三方内容，执行脚本前审查代码与权限；不能运行时如实说明，不声称已通过脚本检查。
 4. 润色后对照原文、代码、配置、日志与指标，检查技术含义和论证边界。通用工作流与技能冲突时按当前用户要求及保真原则处理。
