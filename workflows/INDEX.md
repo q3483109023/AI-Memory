@@ -11,6 +11,7 @@
 | **GitHub 开发、服务器协作、调试和部署** | [engineering-github.md](engineering-github.md) | AI 修改 → CI/单测 → 真实环境运行 → 日志反馈 |
 | **数据集检查、模型实验、误差分析** | [dataset-experiments.md](dataset-experiments.md) | 真实样本/文件结构、评价协议与可复现结果 |
 | **课程项目、报告、考试材料、小组分工** | [coursework-delivery.md](coursework-delivery.md) | 从老师要求/题目反推最小完整交付 |
+| **独立思考与准确表达训练** | [thinking-expression.md](thinking-expression.md) | 从生活观察和精读形成判断，用无提示口述检验迁移 |
 | **专业英语词语、句子与论元关系** | [english-reading.md](english-reading.md) | 依句子语义和语法关系理解、翻译 |
 
 ## 自动选择方式
